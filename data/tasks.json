@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Réviser Express",
+    "description": "Relire le chapitre 4",
+    "status": "todo",
+    "due_date": "2026-12-05",
+    "created_at": "2026-11-20T09:00:00.000Z",
+    "updated_at": "2026-11-20T09:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Préparer le TP MySQL",
+    "description": "Installer MySQL et créer la base",
+    "status": "in_progress",
+    "due_date": "2026-12-12",
+    "created_at": "2026-11-21T10:30:00.000Z",
+    "updated_at": "2026-11-22T14:00:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Rendre le rapport",
+    "description": "Déposer le rapport du TP 1",
+    "status": "done",
+    "due_date": "2026-11-20",
+    "created_at": "2026-11-10T08:15:00.000Z",
+    "updated_at": "2026-11-20T16:45:00.000Z"
+  }
+]
